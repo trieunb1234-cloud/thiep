@@ -908,6 +908,7 @@ render();
   function link(){
     var u=new URL(location.href);u.hash="";u.search="";
     var n=clean(inp.value);if(n)u.searchParams.set("khach",n);
+    u.searchParams.set("v","2");
     return u.toString();
   }
   function copy(){
